@@ -1,0 +1,87 @@
+/* ══════════════════════════════════════════════════════════════
+   PR AGENCY OS — UNIFIED DESIGN SYSTEM (Agency & Client Portal)
+   Dark Luxury Glassmorphism • RTL/LTR Ready • Responsive
+══════════════════════════════════════════════════════════════ */
+:root {
+  --os-bg: #090812;
+  --os-surface: #100d1e;
+  --os-card: #171329;
+  --os-card-hover: #1e1836;
+  --os-accent: #8b5cf6;
+  --os-accent-hover: #7c3aed;
+  --os-accent-soft: rgba(139, 92, 246, 0.14);
+  --os-border: rgba(168, 85, 247, 0.24);
+  --os-border-subtle: rgba(255, 255, 255, 0.08);
+  --os-text: #ffffff;
+  --os-text-muted: #a1a1aa;
+  --os-success: #10b981;
+  --os-warning: #f59e0b;
+  --os-danger: #ef4444;
+  --os-radius: 16px;
+  --os-radius-sm: 10px;
+  --os-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background: var(--os-bg);
+  color: var(--os-text);
+  font-family: 'Cairo', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Unified Cards & Glass Surfaces */
+.os-card {
+  background: var(--os-card);
+  border: 1px solid var(--os-border);
+  border-radius: var(--os-radius);
+  padding: 22px;
+  box-shadow: var(--os-shadow);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.os-card:hover { border-color: rgba(168, 85, 247, 0.45); }
+
+/* Unified Status Badges */
+.os-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.os-badge-success { background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.35); }
+.os-badge-warning { background: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.35); }
+.os-badge-danger  { background: rgba(239, 68, 68, 0.15); color: #f87171; border: 1px solid rgba(239, 68, 68, 0.35); }
+.os-badge-accent  { background: var(--os-accent-soft); color: #c4b5fd; border: 1px solid var(--os-border); }
+
+/* Unified Buttons */
+.os-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: var(--os-radius-sm);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+.os-btn-primary {
+  background: linear-gradient(135deg, var(--os-accent), var(--os-accent-hover));
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(139, 92, 246, 0.35);
+}
+.os-btn-primary:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(139, 92, 246, 0.5); }
+.os-btn-secondary {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--os-border-subtle);
+  color: #e4e4e7;
+}
+.os-btn-secondary:hover { background: rgba(255, 255, 255, 0.1); }
