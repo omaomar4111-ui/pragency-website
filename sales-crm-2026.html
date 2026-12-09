@@ -1789,6 +1789,9 @@
             <button type="button" class="btn btn-sm btn-primary" onclick="openCollagePdfDeck('${lead.id}')">
               تصدير كولاج PDF بهوية PR Agency ↗
             </button>
+            <button type="button" class="btn btn-sm btn-secondary" onclick="convertLeadToClient('${lead.id}')" style="border-color:rgba(16,185,129,0.45);color:#34d399;">
+              ✅ تحويل إلى عميل في البورتال
+            </button>
           </div>
         </div>
 
@@ -1895,6 +1898,32 @@
         content: customText || 'عرض تسويقي وإنتاج إعلاني متكامل من PR Agency.'
       }));
       window.open('/collage-deck.html?leadId=' + encodeURIComponent(leadId), '_blank');
+    }
+
+    async function convertLeadToClient(leadId) {
+      const lead = allLeads.find(l => l.id === leadId);
+      if (!lead) return alert('لم يتم العثور على بيانات العميل المحتمل');
+      if (!confirm(`تحويل "${lead.name || lead.company}" إلى عميل نشط في بوابة العملاء؟`)) return;
+      try {
+        const res = await fetch('/api/admin/clients', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            company_name: lead.company || lead.project_name || lead.name || 'عميل جديد',
+            contact_name: lead.name || '',
+            email: lead.email || `client_${Date.now()}@pragency.com`,
+            phone: lead.phone || ''
+          })
+        });
+        const data = await res.json();
+        if (data.success || res.ok) {
+          alert('✅ تم تحويل العميل وإنشاء حسابه في بوابة العملاء بنجاح!');
+        } else {
+          alert('خطأ: ' + (data.error || 'تعذر التحويل'));
+        }
+      } catch (e) {
+        alert('فشل الاتصال بالسيرفر: ' + e.message);
+      }
     }
 
     // ── CREATE NEW DEAL ────────────────────────────────────────────────
