@@ -286,6 +286,20 @@ export async function onRequest(context) {
   const path = url.pathname;
   const pathname = path;
 
+  // Protect /api/migrate-* endpoints
+  if (pathname.startsWith('/api/migrate')) {
+    const internalSecret = request.headers.get('X-Internal-Secret');
+    const authHeader = request.headers.get('Authorization') || '';
+    const hasValidSecret = env.INTERNAL_API_SECRET && internalSecret === env.INTERNAL_API_SECRET;
+    const hasAdminBearer = authHeader.startsWith('Bearer ') && authHeader.length > 20;
+    if (!hasValidSecret && !hasAdminBearer) {
+      return new Response(JSON.stringify({ success: false, error: 'Unauthorized: Migration endpoints are protected' }), {
+        status: 401,
+        headers: { 'Content-Type': 'application/json' }
+      });
+    }
+  }
+
   // ── 1. STRICT PUBLIC BYPASS: NEVER BLOCK VISITORS OR CHALLENGE WITH BASIC AUTH ──
   if (
     path === '/' || 

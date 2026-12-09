@@ -295,6 +295,10 @@ export async function onRequestPost(context) {
       budget
     });
 
+    if (!result && !leadRowId) {
+      return new Response(JSON.stringify({ success: false, error: "فشل حفظ البيانات في قاعدة البيانات" }), { status: 500, headers: corsHeaders });
+    }
+
     return new Response(
       JSON.stringify({
         success: true,
