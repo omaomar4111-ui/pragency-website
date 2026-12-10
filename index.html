@@ -1076,7 +1076,9 @@ window.dataLayer = window.dataLayer || [];
       .pr-marquee-row:hover .pr-marquee-track, .pr-marquee-row:focus-within .pr-marquee-track { animation-play-state: paused; }
       .pr-portfolio-pill { padding: 12px 26px; border-radius: 999px; background: rgba(139, 92, 246, 0.12); border: 1px solid rgba(167, 139, 250, 0.35); color: #fff; font-weight: 800; font-size: 0.95rem; letter-spacing: 0.5px; }
       .pr-client-marquee-item { display: inline-flex; align-items: center; justify-content: center; width: 150px; height: 76px; padding: 10px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.07); border-radius: 12px; }
-      .pr-client-marquee-item img { width: 100%; height: 100%; max-height: 52px; max-width: 118px; object-fit: contain; filter: brightness(0) invert(1); opacity: 0.88; }
+      .pr-client-marquee-item { overflow: hidden; }
+      .pr-client-marquee-item img { width: 100%; height: 100%; max-height: 48px; max-width: 116px; object-fit: contain; filter: brightness(0) invert(1); opacity: 0.9; }
+      .pr-client-marquee-item img.pr-logo-boost { transform: scale(1.48); }
       @keyframes prMarqueeLTR { 0% { transform: translate3d(-50%, 0, 0); } 100% { transform: translate3d(0, 0, 0); } }
       @keyframes prMarqueeRTL { 0% { transform: translate3d(0, 0, 0); } 100% { transform: translate3d(-50%, 0, 0); } }
       @media (prefers-reduced-motion: reduce) { .pr-marquee-track { animation: none !important; } }
@@ -1105,22 +1107,22 @@ window.dataLayer = window.dataLayer || [];
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-01-bliltna.webp" alt="client-01-bliltna.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-02-home-ix.webp" alt="client-02-home-ix.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-03-kangaroo.webp" alt="client-03-kangaroo.webp" loading="lazy" /></div>
-          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-04-dar.webp" alt="client-04-dar.webp" loading="lazy" /></div>
-          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-05-nh-clinics.webp" alt="client-05-nh-clinics.webp" loading="lazy" /></div>
-          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-06-unit-x.webp" alt="client-06-unit-x.webp" loading="lazy" /></div>
-          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-07-mountain-view.webp" alt="client-07-mountain-view.webp" loading="lazy" /></div>
-          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-08-merath.webp" alt="client-08-merath.webp" loading="lazy" /></div>
-          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-09-memaar.webp" alt="client-09-memaar.webp" loading="lazy" /></div>
+          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-04-dar.webp" alt="client-04-dar.webp" loading="lazy"  class="pr-logo-boost" /></div>
+          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-05-nh-clinics.webp" alt="client-05-nh-clinics.webp" loading="lazy"  class="pr-logo-boost" /></div>
+          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-06-unit-x.webp" alt="client-06-unit-x.webp" loading="lazy"  class="pr-logo-boost" /></div>
+          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-07-mountain-view.webp" alt="client-07-mountain-view.webp" loading="lazy"  class="pr-logo-boost" /></div>
+          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-08-merath.webp" alt="client-08-merath.webp" loading="lazy"  class="pr-logo-boost" /></div>
+          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-09-memaar.webp" alt="client-09-memaar.webp" loading="lazy"  class="pr-logo-boost" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-10-sak.webp" alt="client-10-sak.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-11-address.webp" alt="client-11-address.webp" loading="lazy" /></div>
-          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-12-evergreen.webp" alt="client-12-evergreen.webp" loading="lazy" /></div>
+          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-12-evergreen.webp" alt="client-12-evergreen.webp" loading="lazy"  class="pr-logo-boost" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-13-jg.webp" alt="client-13-jg.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-14-island-gym.webp" alt="client-14-island-gym.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-15-iskin.webp" alt="client-15-iskin.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-16-paws.webp" alt="client-16-paws.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-17-xgarage.webp" alt="client-17-xgarage.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-18-ovo.webp" alt="client-18-ovo.webp" loading="lazy" /></div>
-          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-19-swan.webp" alt="client-19-swan.webp" loading="lazy" /></div>
+          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-19-swan.webp" alt="client-19-swan.webp" loading="lazy"  class="pr-logo-boost" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-20-godzilla.webp" alt="client-20-godzilla.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-22-snoopy.webp" alt="client-22-snoopy.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-21-isweet.png" alt="client-21-isweet.png" loading="lazy" /></div>
@@ -1129,22 +1131,22 @@ window.dataLayer = window.dataLayer || [];
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-01-bliltna.webp" alt="client-01-bliltna.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-02-home-ix.webp" alt="client-02-home-ix.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-03-kangaroo.webp" alt="client-03-kangaroo.webp" loading="lazy" /></div>
-          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-04-dar.webp" alt="client-04-dar.webp" loading="lazy" /></div>
-          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-05-nh-clinics.webp" alt="client-05-nh-clinics.webp" loading="lazy" /></div>
-          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-06-unit-x.webp" alt="client-06-unit-x.webp" loading="lazy" /></div>
-          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-07-mountain-view.webp" alt="client-07-mountain-view.webp" loading="lazy" /></div>
-          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-08-merath.webp" alt="client-08-merath.webp" loading="lazy" /></div>
-          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-09-memaar.webp" alt="client-09-memaar.webp" loading="lazy" /></div>
+          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-04-dar.webp" alt="client-04-dar.webp" loading="lazy"  class="pr-logo-boost" /></div>
+          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-05-nh-clinics.webp" alt="client-05-nh-clinics.webp" loading="lazy"  class="pr-logo-boost" /></div>
+          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-06-unit-x.webp" alt="client-06-unit-x.webp" loading="lazy"  class="pr-logo-boost" /></div>
+          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-07-mountain-view.webp" alt="client-07-mountain-view.webp" loading="lazy"  class="pr-logo-boost" /></div>
+          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-08-merath.webp" alt="client-08-merath.webp" loading="lazy"  class="pr-logo-boost" /></div>
+          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-09-memaar.webp" alt="client-09-memaar.webp" loading="lazy"  class="pr-logo-boost" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-10-sak.webp" alt="client-10-sak.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-11-address.webp" alt="client-11-address.webp" loading="lazy" /></div>
-          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-12-evergreen.webp" alt="client-12-evergreen.webp" loading="lazy" /></div>
+          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-12-evergreen.webp" alt="client-12-evergreen.webp" loading="lazy"  class="pr-logo-boost" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-13-jg.webp" alt="client-13-jg.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-14-island-gym.webp" alt="client-14-island-gym.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-15-iskin.webp" alt="client-15-iskin.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-16-paws.webp" alt="client-16-paws.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-17-xgarage.webp" alt="client-17-xgarage.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-18-ovo.webp" alt="client-18-ovo.webp" loading="lazy" /></div>
-          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-19-swan.webp" alt="client-19-swan.webp" loading="lazy" /></div>
+          <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-19-swan.webp" alt="client-19-swan.webp" loading="lazy"  class="pr-logo-boost" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-20-godzilla.webp" alt="client-20-godzilla.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-22-snoopy.webp" alt="client-22-snoopy.webp" loading="lazy" /></div>
           <div class="pr-client-marquee-item"><img src="assets/logos/clients/client-21-isweet.png" alt="client-21-isweet.png" loading="lazy" /></div>
